@@ -1,3 +1,8 @@
+# logic circuit
+
+![image](https://github.com/user-attachments/assets/e05a6472-59b0-4197-8dfb-39642381e503)
+
+
 # one photon gain
 
 測定したLEDデータ
