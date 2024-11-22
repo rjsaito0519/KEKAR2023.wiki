@@ -1,6 +1,6 @@
 # logic circuit
 
-![image](https://github.com/user-attachments/assets/6c323da2-c043-4e7d-b7b7-0d72b4c52f0f)
+![image](https://github.com/user-attachments/assets/29e68c6d-ce11-4912-9fe7-1bc24e324223)
 
 
 # ADC
