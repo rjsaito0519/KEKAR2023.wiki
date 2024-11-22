@@ -1,5 +1,5 @@
 # logic circuit
 
-![image](https://github.com/user-attachments/assets/98cb74fa-638b-44ba-a2a0-329a670693bc)
+![image](https://github.com/user-attachments/assets/41e083ec-eaa2-410b-bc66-20dd4b759a7d)
 
-![image](https://github.com/user-attachments/assets/49fc3bf9-e700-403a-850c-b2db1c1b3cbd)
+![image](https://github.com/user-attachments/assets/b03f4409-6baf-47e3-b75a-83e6724b069f)
