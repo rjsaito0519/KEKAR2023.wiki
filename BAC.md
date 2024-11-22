@@ -1,6 +1,6 @@
 # logic circuit
 
-![image](https://github.com/user-attachments/assets/e05a6472-59b0-4197-8dfb-39642381e503)
+![image](https://github.com/user-attachments/assets/cd7f937f-0035-4cb8-80e8-7ef12b4f939b)
 
 
 # one photon gain
