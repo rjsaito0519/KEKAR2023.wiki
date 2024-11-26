@@ -94,6 +94,19 @@
 
 ## @J-PARC 1 cm
 
+データの入っているch mapが少々ややこしくて、以下のようになっている
+| segment | data       |
+|:-------:|:----------:|
+| U1      | kvca[0]    |
+| U2      | kvca[1]    |
+| U3      | kvca[2]    |
+| U4      | kvca[3]    |
+| D1      | kvcsuma[0] |
+| D2      | kvcsuma[1] |
+| D3      | kvcsuma[2] |
+| D4      | kvcsuma[3] |
+
+
 | Run Number | KVC Voltage [V]  | LED Voltage [V] | Amp Board   | MPPC Segment | Comment |
 |:----------:|:----------------:|:---------------:|:-----------:|:------------:|:--------|
 | 23         | 58               | 5.42            | UP, DOWN    | 1            |         |
