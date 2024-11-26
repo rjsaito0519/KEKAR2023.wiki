@@ -9,8 +9,7 @@
 
 ## @Tohoku 2 cm
 
-# Run Table
-
+おそらくKVCの電圧は57 V。
 多分MPPC segmentに書いてあるものは構造が見えたものを書いていて、基本的には全部同時に見ているんだと思う。Amp Boardの番号がkvcaのチャンネルと対応している
 
 | Run Number | LED Voltage [V]  | Amp Board      | MPPC Segment   | Comment                                   |
