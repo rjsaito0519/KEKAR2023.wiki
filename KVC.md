@@ -90,3 +90,35 @@
 | 257        | 56              | Pedestal        | UP, DOWN  | 1 - 16       | KVC sum connected      |
 | 258        | 57              | Pedestal        | UP, DOWN  | 1 - 16       | KVC sum connected      |
 | 259        | 58              | Pedestal        | UP, DOWN  | 1 - 16       | KVC sum connected      |
+
+
+## @J-PARC 1 cm
+
+| Run Number | KVC Voltage [V]  | LED Voltage [V] | Amp Board   | MPPC Segment | Comment |
+|:----------:|:----------------:|:---------------:|:-----------:|:------------:|:--------|
+| 23         | 58               | 5.42            | UP, DOWN    | 1            |         |
+| 24         | 58               | 5.22            | UP, DOWN    | 5            |         |
+| 26         | 58               | 5.27            | UP, DOWN    | 2            |         |
+| 28         | 58               | 5.16            | UP, DOWN    | 6            |         |
+| 30         | 58               | 5.28            | UP, DOWN    | 3            |         |
+| 31         | 58               | 5.17            | UP, DOWN    | 7            |         |
+| 32         | 58               | pedestal        | UP, DOWN    | 3, 7         |         |
+| 34         | 58               | pedestal        | UP, DOWN    | 4, 8         |         |
+| 35         | 58               | 5.28            | UP, DOWN    | 4            |         |
+| 36         | 58               | 5.17            | UP, DOWN    | 8            |         |
+| 37         | 58               | pedestal        | UP, DOWN    | 1, 5         |         |
+| 38         | 58               | pedestal        | UP, DOWN    | 2, 6         |         |
+| 43         | 58               | pedestal        | UP, DOWN    | 9, 13        |         |
+| 45         | 58               | 5.28            | UP          | 9            |         |
+| 47         | 58               | 5.22            | DOWN        | 9            |         |
+| 48         | 58               | 5.32            | UP, DOWN    | 13           |         |
+| 49         | 58               | pedestal        | UP, DOWN    | 10, 14       |         |
+| 51         | 58               | 5.16            | UP, DOWN    | 10           |         |
+| 52         | 58               | 5.26            | UP, DOWN    | 10, 14       |         |
+| 53         | 58               | pedestal        | UP, DOWN    | 11, 15       |         |
+| 55         | 58               | 5.13            | UP, DOWN    | 11           |         |
+| 57         | 58               | 5.26            | UP, DOWN    | 15           |         |
+| 58         | 58               | pedestal        | UP, DOWN    | 12, 16       |         |
+| 60         | 58               | 5.16            | UP, DOWN    | 12           |         |
+| 61         | 58               | 5.26            | UP, DOWN    | 16           |         |
+
