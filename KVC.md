@@ -116,6 +116,7 @@
 | D3      | kvcsuma[2] |
 | D4      | kvcsuma[3] |
 
+MPPC segmentと書いているものは1-4がch1に属して、5-8がch2に...のようになっているはず。
 
 | Run Number | KVC Voltage [V]  | LED Voltage [V] | Amp Board   | MPPC Segment | Comment |
 |:----------:|:----------------:|:---------------:|:-----------:|:------------:|:--------|
