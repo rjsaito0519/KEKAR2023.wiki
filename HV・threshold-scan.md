@@ -3,7 +3,7 @@
 このデータを使って、どのHV・thresholdで測定するか決める。検出器にhitがあったかどうかは、トリガーカウンターは使わずに、自身のtdcが領域内(w/ beamのデータで決める)にあるかどうかで決めることにする。
 
 ### High Voltage Settings
-| w/ beam | w/o beam | HV      | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
+| w/ beam | w/o beam | SAC HV  | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
 |:-------:|:--------:|:-------:|:------------------:|:----------:|:------------------:|:----------:|:------------------:|:----------:|
 | 269     | 295      | High    | 30                 | 58         | 30                 | 58         | 50                 | 58         |
 | 270     | 296      | High    | 40                 | 58         | 75                 | 58         | 75                 | 58         |
@@ -12,7 +12,7 @@
 | 273     | 299      | High    | 70                 | 58         | 150                | 58         | 150                | 58         |
 
 ### Middle Voltage Settings
-| w/ beam | w/o beam | HV      | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
+| w/ beam | w/o beam | SAC HV  | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
 |:-------:|:--------:|:-------:|:------------------:|:----------:|:------------------:|:----------:|:------------------:|:----------:|
 | 274     | 290      | Middle  | 30                 | 57         | 30                 | 57         | 50                 | 57         |
 | 275     | 291      | Middle  | 40                 | 57         | 75                 | 57         | 75                 | 57         |
@@ -21,7 +21,7 @@
 | 278     | 294      | Middle  | 70                 | 57         | 150                | 57         | 150                | 57         |
 
 ### Low Voltage Settings
-| w/ beam | w/o beam | HV      | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
+| w/ beam | w/o beam | SAC HV  | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
 |:-------:|:--------:|:-------:|:------------------:|:----------:|:------------------:|:----------:|:------------------:|:----------:|
 | 280     | 285      | Low     | 30                 | 56         | 30                 | 56         | 50                 | 56         |
 | 281     | 286      | Low     | 40                 | 56         | 75                 | 56         | 75                 | 56         |
@@ -34,7 +34,7 @@
 # Condition 2
 
 ### High Voltage Settings
-| w/ beam | w/o beam | HV      | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
+| w/ beam | w/o beam | SAC HV  | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
 |:-------:|:--------:|:-------:|:------------------:|:----------:|:------------------:|:----------:|:------------------:|:----------:|
 | 412     | 429      | High    | 30                 | 58         | 30                 | 58         | 50                 | 58         |
 | 445     | 446      |         |                    |            |                    | 58         | 60                 |            |
@@ -44,7 +44,7 @@
 | 417     | 433      | High    | 70                 | 58         | 150                | 58         | 150                | 58         |
 
 ### Middle Voltage Settings
-| w/ beam | w/o beam | HV      | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
+| w/ beam | w/o beam | SAC HV  | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
 |:-------:|:--------:|:-------:|:------------------:|:----------:|:------------------:|:----------:|:------------------:|:----------:|
 | 418     | 434      | Middle  | 30                 | 57         | 30                 | 57         | 50                 | 57         |
 | 419     | 435      | Middle  | 40                 | 57         | 75                 | 57         | 75                 | 57         |
@@ -53,7 +53,7 @@
 | 422     | 438      | Middle  | 70                 | 57         | 150                | 57         | 150                | 57         |
 
 ### Low Voltage Settings
-| w/ beam | w/o beam | HV      | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
+| w/ beam | w/o beam | SAC HV  | SAC threshold [mV] | SAC HV [V] | KVC threshold [mV] | KVC HV [V] | BAC threshold [mV] | BAC HV [V] |
 |:-------:|:--------:|:-------:|:------------------:|:----------:|:------------------:|:----------:|:------------------:|:----------:|
 | 423     | 439      | Low     | 30                 | 56         | 30                 | 56         | 50                 | 56         |
 | 424     | 440      | Low     | 40                 | 56         | 75                 | 56         | 75                 | 56         |
