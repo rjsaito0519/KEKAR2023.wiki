@@ -1,6 +1,10 @@
-# Condition 1
-
 このデータを使って、どのHV・thresholdで測定するか決める。検出器にhitがあったかどうかは、トリガーカウンターは使わずに、自身のtdcが領域内(w/ beamのデータで決める)にあるかどうかで決めることにする。
+
+
+BACは問題ない。KVCは一応ちゃんとmv -> NPEの変換するうえで、それだけのためにトリガーカウンター使ってきれいなイベントを調べてあげたほうがいいかも。それとは別にTDCは結構広めにとってあげたほうがよさそう。これはBAC・KVCともに。
+
+
+# Condition 1
 
 ### High Voltage Settings
 | w/ beam | w/o beam | SAC HV  | SAC threshold [mV] | KVC HV [V] | KVC threshold [mV] | BAC HV [V] | BAC threshold [mV] |
